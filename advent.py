@@ -19,10 +19,14 @@ if dec1 == "yes":
     if dec2 == "yes":
         print("Entering mysterious room")
         print("A chest!")
-        coins + 50
+        coins = coins + 50
         print("u've found 50 coins, coin total:",coins)
     elif dec2 == "no":
         print("Avoiding the room")
+        dec3 = input("You see a blue door, open it?\n").lower()
+        if dec3 == "yes":
+            health = health - 20
+            print("u encounter bats, they bit u, health:", health)
     else :
         print("say yes or no, player")
 
